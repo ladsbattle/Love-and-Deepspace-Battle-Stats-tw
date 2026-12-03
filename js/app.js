@@ -2116,7 +2116,7 @@ function cardLayerBlock({ card, partner, dir, label, emptyMessage }) {
     </div>
     <div class="layer-data-grid">
       <div class="layer-data-cell"><div class="card-name">${escapeHtml(card)}${rankIconMarkup(card)}</div></div>
-      <div class="layer-data-cell"><div class="partner-name">${escapeHtml(partner)}</div></div>
+      <div class="layer-data-cell"><div class="partner-name">${companionInlineMarkup(partner)}</div></div>
     </div>
   </div>`;
 }
@@ -2199,7 +2199,7 @@ function companionIconMarkup(partner) {
 function companionInlineMarkup(partner) {
   const text = String(partner || '').trim();
   if (!text) return '';
-  return `<span class="companion-inline">${companionIconMarkup(text)}<span class="companion-name">${escapeHtml(text)}</span></span>`;
+  return `<span class="companion-inline"><span class="companion-name">${escapeHtml(text)}</span>${companionIconMarkup(text)}</span>`;
 }
 
 function modalLayerTitleMarkup(label) {
@@ -2239,7 +2239,7 @@ function modalConfigRow({ label, card, partner, dir, emptyMessage }) {
     </div>
     <div class="modal-config-fields">
       <div class="modal-config-field">
-        <div class="modal-config-label">日卡及階數</div>
+        <div class="modal-config-label">日卡</div>
         <div class="modal-config-main card-value"><span class="card-rank-text">${escapeHtml(card)}</span>${rankIconMarkup(card)}</div>
       </div>
       <div class="modal-config-field partner-field">

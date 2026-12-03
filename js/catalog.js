@@ -15,7 +15,7 @@ const CHARACTER_RELEASES = {
 const ORBIT_CATALOG = [
   { key: '開放', label: '開放穩定', group: 'open', order: 10, maxLevel: 300, visible: true },
   { key: '波動', label: '開放波動', group: 'open', order: 20, maxLevel: 60, rangeSize: 10, visible: true },
-  { key: '光', label: '光', group: 'directional', order: 30, maxLevel: 210, visible: CHARACTER_RELEASES['沈星回'] },
+  { key: '光', label: '光', group: 'directional', order: 30, maxLevel: 240, visible: CHARACTER_RELEASES['沈星回'] },
   { key: '冰', label: '冰', group: 'directional', order: 40, maxLevel: 210, visible: CHARACTER_RELEASES['黎深'] },
   { key: '火', label: '火', group: 'directional', order: 50, maxLevel: 240, visible: CHARACTER_RELEASES['祁煜'] },
   { key: '能量', label: '能量', group: 'directional', order: 60, maxLevel: 180, visible: CHARACTER_RELEASES['秦徹'] },
@@ -30,6 +30,7 @@ const CHARACTER_CATALOG = [
       { name: '逐光騎士', rarity: 5, order: 10 },
       { name: '光獵', rarity: 5, order: 20 },
       { name: '暗蝕國王', rarity: 5, order: 30 },
+      { name: '靈輝之王', rarity: 5, order: 40 },
       { name: 'Evol特警', rarity: 4 },
       { name: '深空獵人', rarity: 4 },
       { name: '遙遠少年', rarity: 4 }
